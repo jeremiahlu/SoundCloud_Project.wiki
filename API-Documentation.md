@@ -1,6 +1,6 @@
 Welcome to the AA_Project_SoundCloud wiki!
 
-# `<name of application here>`
+# `<aA Project SoundCloud>`
 
 ## Database Schema Design
 
