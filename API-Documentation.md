@@ -1,5 +1,5 @@
 
-# `aA Project SoundCloud`
+# `SoundCloud Project`
 
 ## Database Schema Design
 
