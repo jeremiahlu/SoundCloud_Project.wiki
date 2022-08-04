@@ -3,7 +3,7 @@
 
 ## Database Schema Design
 
-`![Database Schema](<iframe width="560" height="315" src='https://dbdiagram.io/embed/62eb1aa9f31da965e877960a'> </iframe>)`
+``
 
 ## API Documentation
 
