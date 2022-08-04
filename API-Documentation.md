@@ -53,7 +53,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /Users/username
+  * URL: /users/:username
   * Body: none
 
 * Successful Response
@@ -147,7 +147,7 @@ user's information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /Users/sign-up
+  * URL: /users/sign-up
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -273,7 +273,7 @@ Returns all the songs created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /Users/username/songs
+  * URL: /users/:username/songs
   * Body: none
 
 * Successful Response
@@ -307,7 +307,7 @@ Returns all the songs created by the specified artist.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /songs/:artistId
+  * URL: /artists/:artistId/songs
   * Body: none
 
 * Successful Response
@@ -354,7 +354,7 @@ Returns the details of a song specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /songs/:songId/info
+  * URL: /songs/:songId
   * Body: none
 
 * Successful Response
@@ -648,7 +648,7 @@ Creates and returns a new playlist.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /Users/username/playlists/create-playlist
+  * URL: /playlists
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -701,7 +701,7 @@ Add a song to a playlist specified by the playlist's id.
 * Require proper authorization: Playlist must belong to the current user
 * Request
   * Method: POST
-  * URL: /Users/username/playlists/:playlistId/add-song
+  * URL: /playlists/:playlistId/songs
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -759,7 +759,7 @@ Returns the details of a playlist specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /Users/username/playlists/:playlistId/info
+  * URL: /playlists/:playlistId
   * Body: none
 
 * Successful Response
@@ -813,7 +813,7 @@ Updates and returns an existing playlist.
 * Require proper authorization: Playlist must belong to the current user
 * Request
   * Method: PUT
-  * URL: /Users/username/playlists/:playlistId/edit
+  * URL: /playlists/:playlistId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -879,7 +879,7 @@ Deletes an existing playlist.
 * Require proper authorization: Playlist must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /Users/username/playlists/:playlistId
+  * URL: /playlists/:playlistId
   * Body: none
 
 * Successful Response
@@ -915,7 +915,7 @@ Returns all the playlists created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /Users/username/playlists
+  * URL: /users/:username/playlists
   * Body: none
 
 * Successful Response
@@ -947,8 +947,8 @@ Returns all the comments that belong to a song specified by id.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: /songs/:songId/comments
   * Body: none
 
 * Successful Response
@@ -1061,7 +1061,7 @@ Update and return an existing comment.
 * Require proper authorization: Comment must belong to the current user
 * Request
   * Method: PUT
-  * URL: /Users/username/songs/:songId/comments/:commentId
+  * URL: /comments/:commentId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1126,7 +1126,7 @@ Delete an existing comment.
 * Require proper authorization: Comment must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /Users/username/songs/:songId/comments/:commentId
+  * URL: /comments/:commentId
   * Body: none
 
 * Successful Response
@@ -1196,7 +1196,7 @@ Returns all the Albums created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /Users/username/albums
+  * URL: /users/:username/albums
   * Body: none
 
 * Successful Response
@@ -1273,7 +1273,7 @@ Returns the details of an album specified by its id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /artists/:artistId/albums/:albumId/info
+  * URL: /albums/:albumId
   * Body: none
 
 * Successful Response
@@ -1332,7 +1332,7 @@ Creates and returns a new album.
 * Require Authentication: true
 * Request
   * Method: POST
-  * URL: /artists/:artistId/albums
+  * URL: /albums
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1387,7 +1387,7 @@ Updates and returns an existing album.
 * Require proper authorization: Album must belong to the current user
 * Request
   * Method: PUT
-  * URL: /Users/username/albums/:albumId
+  * URL: /albums/:albumId
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -1455,7 +1455,7 @@ Deletes an existing album.
 * Require proper authorization: Album must belong to the current user
 * Request
   * Method: DELETE
-  * URL: /Users/username/albums/:albumId
+  * URL: /albums/:albumId
   * Body: none
 
 * Successful Response
@@ -1493,7 +1493,7 @@ Returns the details of an artist specified by their id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /artists/:artistId/info
+  * URL: /artists/:artistId
   * Body: none
 
 * Successful Response
@@ -1531,8 +1531,8 @@ Return songs filtered by query parameters.
 
 * Require Authentication: false
 * Request
-  * Method: ?
-  * URL: ?
+  * Method: GET
+  * URL: /songs
   * Query Parameters
     * page: integer, minimum: 0, maximum: 10, default: 0
     * size: integer, minimum: 0, maximum: 20, default: 20
