@@ -53,7 +53,7 @@ Returns the information about the current user that is logged in.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/:username
+  * URL: /users/:id
   * Body: none
 
 * Successful Response
@@ -80,7 +80,7 @@ information.
 * Require Authentication: false
 * Request
   * Method: POST
-  * URL: /login
+  * URL: /users/login
   * Headers:
     * Content-Type: application/json
   * Body:
@@ -273,7 +273,7 @@ Returns all the songs created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/:username/songs
+  * URL: /users/:userId/songs
   * Body: none
 
 * Successful Response
@@ -915,7 +915,7 @@ Returns all the playlists created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/:username/playlists
+  * URL: /users/:userId/playlists
   * Body: none
 
 * Successful Response
@@ -1196,7 +1196,7 @@ Returns all the Albums created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /users/:username/albums
+  * URL: /users/:userId/albums
   * Body: none
 
 * Successful Response
