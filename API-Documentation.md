@@ -307,7 +307,7 @@ Returns all the songs created by the specified artist.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /api/users/:userId/songs
+  * URL: /api/users/:id/songs
   * Body: none
 
 * Successful Response
@@ -604,7 +604,7 @@ Returns all the playlists created by the specified artist.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /users/:userId/playlists
+  * URL: /users/:id/playlists
   * Body: none
 
 * Successful Response
@@ -915,7 +915,7 @@ Returns all the playlists created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/users/:userId/playlists
+  * URL: /api/users/:id/playlists
   * Body: none
 
 * Successful Response
@@ -1196,7 +1196,7 @@ Returns all the Albums created by the current user.
 * Require Authentication: true
 * Request
   * Method: GET
-  * URL: /api/users/:userId/albums
+  * URL: /api/users/:id/albums
   * Body: none
 
 * Successful Response
@@ -1228,7 +1228,7 @@ Returns all the albums created by the specified artist.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /api/users/:userId/albums
+  * URL: /api/users/:id/albums
   * Body: none
 
 * Successful Response
@@ -1493,7 +1493,7 @@ Returns the details of an artist specified by their id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /api/users/:userId
+  * URL: /api/users/:id
   * Body: none
 
 * Successful Response
