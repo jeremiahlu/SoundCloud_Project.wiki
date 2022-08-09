@@ -604,7 +604,7 @@ Returns all the playlists created by the specified artist.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /users/:id/playlists
+  * URL: api//users/:id/playlists
   * Body: none
 
 * Successful Response
