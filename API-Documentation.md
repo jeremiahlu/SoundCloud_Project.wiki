@@ -1493,7 +1493,7 @@ Returns the details of an artist specified by their id.
 * Require Authentication: false
 * Request
   * Method: GET
-  * URL: /api/users/:id
+  * URL: /api/artists/:id
   * Body: none
 
 * Successful Response
