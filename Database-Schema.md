@@ -1,4 +1,4 @@
 Soundcloud Database Schema 
 
-[![Screen Shot 2022-08-13 at 15 18 05 PM](https://user-images.githubusercontent.com/96208179/184507786-aa642702-df05-4354-85f2-8967c04e810c.png)](https://dbdiagram.io/d/62eb1aa9f31da965e877960a)
+[![Screen Shot 2022-08-25 at 21 32 53 PM](https://user-images.githubusercontent.com/96208179/186797511-3dd10b4c-2124-490c-bfb0-07abc4a0bb94.png)](https://dbdiagram.io/d/62eb1aa9f31da965e877960a)
 
